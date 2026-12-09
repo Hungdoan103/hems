@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>HEM'S — Journeys through the seasons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+    
+  </head>
+  <body>
+    <header class="site">
+      <div class="site-in">
+        <a class="wordmark" href="#top">H<em>E</em>M'S</a>
+        <nav class="main" aria-label="Main">
+          <a href="#cuoi">Cuội</a>
+          <a href="#ho-guom">Hồ Gươm</a>
+          <a href="#crafts">Discover</a>
+          <a href="#journeys" class="active" aria-current="page">Journey</a>
+          <a href="#passport">Digital Passport</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2Z"/></svg>
+          <span id="themeLabel">Night</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ================= HERO ================= -->
+      <div class="hero">
+        <svg class="hero-drum" viewBox="0 0 200 200" aria-hidden="true" data-drum></svg>
+        <svg class="hero-mountains" viewBox="0 0 1440 340" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 210 L150 120 L300 190 L470 90 L640 180 L810 110 L980 200 L1150 130 L1300 195 L1440 140 L1440 340 L0 340 Z" fill="#274133" opacity="0.12"/>
+          <path d="M0 260 L180 180 L360 245 L560 155 L760 240 L960 175 L1160 250 L1330 200 L1440 235 L1440 340 L0 340 Z" fill="#9AB08D" opacity="0.22"/>
+          <path d="M0 305 L220 245 L430 295 L660 230 L880 298 L1100 248 L1290 300 L1440 268 L1440 340 L0 340 Z" fill="#7D2027" opacity="0.09"/>
+        </svg>
+        <div class="wrap hero-in">
+          <p class="over">Hành trình bốn mùa · Journeys of Vietnam</p>
+          <h1>Journeys through <span class="lac">the seasons</span></h1>
+          <p class="lede">Three regions, four seasons. Each tour links four places through what you can <strong>see, hear, smell, taste and touch</strong> in that season — every stop opens with its story, and every story, in time, invites you to the table.</p>
+
+          <div class="senses" aria-label="Filter journeys by their leading sense">
+            <div class="wheel" id="wheel">
+              <svg class="wheel-drum" viewBox="0 0 200 200" aria-hidden="true" data-drum></svg>
+              <div class="orbit" id="sensesRow"></div>
+              <div class="wheel-center" aria-hidden="true">
+                <span class="wc-el">Ngũ hành · Five elements</span>
+                <span class="wc-name" id="wheelCenterName">The turning senses</span>
+                <span class="wc-hint" id="wheelCenterHint">The wheel turns slowly — touch a sense to follow it</span>
+              </div>
+            </div>
+            <p class="senses-note">Five senses turning on one wheel, as the five elements turn through the year. Touch a sense to follow the journeys it leads — or touch it again to wander freely.</p>
+          </div>
+          <div class="painted-wood" aria-hidden="true" style="margin-top:26px"></div>
+        </div>
+      </div>
+
+      <!-- ================= REGIONS ================= -->
+      <section class="block" id="regions-sec" style="padding-top:26px">
+        <div class="wrap">
+          <div class="region-panel">
+            <h2>Where would you like to travel?</h2>
+            <p class="sec-sub">Choose a region. You can change it any time.</p>
+            <div class="regions" id="regionsRow" role="group" aria-label="Choose a region"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HỒ GƯƠM — FEATURED LIVE ROUTE ================= -->
+      <section class="block" id="ho-guom" style="padding-top:34px">
+        <div class="wrap">
+          <div class="hg-banner">
+            <div class="hg-txt">
+              <p class="k">Lộ trình trình diễn · Tại Hồ Gươm</p>
+              <h2>Hồ Gươm — một vòng hồ, ngàn năm Thăng Long</h2>
+              <p>Một vòng đi bộ quanh mặt hồ chưa đầy hai cây số, mà mỗi bước là một lớp chuyện: gươm báu trả về cho Rùa thần, ngọn bút viết lên trời xanh, cây cầu đỏ đón ánh mặt trời đầu tiên, và những món phố cổ mà người lần đầu đến Hà Nội nhất định phải nếm. Lộ trình này làm ra để đi thật — mở trang lên, đi theo từng chặng, kể chuyện tại chỗ và dừng lại ăn đúng món của phố.</p>
+              <div class="hg-meta">
+                <span class="hg-chip"><b>7</b> chặng di tích &amp; phố cổ</span>
+                <span class="hg-chip"><b>5</b> món phải thử</span>
+                <span class="hg-chip">Khoảng <b>3 giờ</b> · đi bộ</span>
+                <span class="hg-chip">Đẹp nhất <b>buổi sớm</b></span>
+              </div>
+              <div class="hg-actions">
+                <button type="button" class="seal-btn" id="hgStartBtn">Bắt đầu hành trình</button>
+                <span class="hg-note">Trong hành trình có nút “Chữ lớn” — bật lên để cả đoàn cùng đọc khi trình diễn tại hồ.</span>
+              </div>
+            </div>
+            <figure class="hg-fig">
+              <img src="assets/img-01.webp" alt="Tháp Rùa trên đảo nhỏ giữa Hồ Hoàn Kiếm trong nắng sớm, lá thu đỏ khung phía trên" />
+              <svg class="hg-waves" viewBox="0 0 600 44" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#EDDDC5" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M-6 12 q15 -10 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/><path d="M-6 30 q15 -10 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/></g></svg>
+              <figcaption>Tháp Rùa soi bóng trên mặt hồ — trái tim của vòng đi.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= JOURNEYS ================= -->
+      <section class="block" id="journeys">
+        <div class="wrap">
+          <div class="plain-head"><h2>All journeys</h2>
+          <p class="sec-sub" id="gridSub">Twelve journeys — three regions through four seasons, each one a thread of four places.</p></div>
+          <div class="grid" id="grid"></div>
+          <p class="empty-note" id="emptyNote">No journey walks this way yet — loosen a filter and the road opens again.</p>
+        </div>
+      </section>
+
+      <!-- ================= CUỘI ================= -->
+      <section class="block" id="cuoi">
+        <div class="wrap">
+          <div class="cuoi">
+            <svg class="moon" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="34" fill="#C8B067"/>
+              <circle cx="60" cy="60" r="34" fill="none" stroke="#C8B067" stroke-width="1.5"/>
+              <circle cx="49" cy="50" r="5" fill="#CE9042" opacity=".7"/><circle cx="70" cy="70" r="4" fill="#CE9042" opacity=".6"/><circle cx="66" cy="44" r="3" fill="#CE9042" opacity=".6"/>
+              <path d="M14 96 C30 78 44 88 60 80 C78 71 92 82 106 68" fill="none" stroke="#9AB08D" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+              <path d="M20 106 C36 92 52 100 68 92 C84 85 94 92 104 84" fill="none" stroke="#9AB08D" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+              <g stroke="#C8B067" stroke-width="1.4" stroke-linecap="round"><path d="M22 26 l0 6 M19 29 l6 0"/><path d="M96 20 l0 5 M93.5 22.5 l5 0"/><path d="M88 96 l0 5 M85.5 98.5 l5 0"/></g>
+            </svg>
+            <div>
+              <h2>Cuội walks with you</h2>
+              <p>Under the old banyan tree, <b>Chú Cuội</b> — the boy who followed his magic banyan to the moon — keeps the road's stories. On every journey here, Cuội speaks first: of the scholars who carved their names in stone, of drums sounding across a flooded delta, of a bowl of noodles that carries a whole city's memory. Follow his voice from place to place, and let each place finish its story on the tongue.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CRAFTS ================= -->
+      <section class="block" id="crafts">
+        <div class="wrap">
+          <div class="sec-head"><h2>Crafts along the way</h2><span class="rule" aria-hidden="true"></span></div>
+          <p class="sec-sub">Vietnam is held together by things made slowly by hand. These are the textures your fingers will meet on the road — paper, clay, thread and lacquer.</p>
+          <div class="crafts">
+            <article class="craft">
+              <div class="swatch sw-dongho" role="img" aria-label="Đông Hồ woodblock print colours — natural pigments on dó paper"></div>
+              <div class="txt">
+                <h3>Đông Hồ woodblock prints</h3>
+                <p>Prints pressed from carved jackfruit-wood blocks onto dó paper, coloured only with what the land gives — indigo leaves, burnt bamboo, điệp shell that glitters like mother-of-pearl.</p>
+                <p class="where">Bắc Ninh · North, Spring</p>
+              </div>
+            </article>
+            <article class="craft">
+              <div class="swatch sw-battrang" role="img" aria-label="Bát Tràng blue-and-white crackle glaze porcelain"></div>
+              <div class="txt">
+                <h3>Bát Tràng porcelain</h3>
+                <p>Seven centuries of kilns along the Red River. White clay, a crackle glaze like ice on a winter pond, and cobalt flowers painted freehand before the firing decides the rest.</p>
+                <p class="where">Hà Nội · North, Autumn</p>
+              </div>
+            </article>
+            <article class="craft">
+              <div class="swatch sw-brocade" role="img" aria-label="Highland thổ cẩm brocade pattern in lacquer red, gold and indigo"></div>
+              <div class="txt">
+                <h3>Highland thổ cẩm brocade</h3>
+                <p>On wooden looms in Sa Pa and Bắc Hà, H'Mông and Dao weavers set whole landscapes into cloth — terraces, stars and river bends, diamond by diamond, in hemp and indigo.</p>
+                <p class="where">Lào Cai · North, Winter</p>
+              </div>
+            </article>
+            <article class="craft">
+              <div class="swatch sw-lacquer" role="img" aria-label="Sơn mài lacquerware — deep red lacquer with gold leaf"></div>
+              <div class="txt">
+                <h3>Sơn mài lacquer</h3>
+                <p>Sap from the sơn tree, layered and polished a dozen times over, inlaid with eggshell and gold. A lacquered surface is never flat — it holds depth the way still water holds the sky.</p>
+                <p class="where">Hà Nội · Every season</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PASSPORT ================= -->
+      <section class="block" id="passport">
+        <div class="wrap">
+          <div class="sec-head"><h2>The traveller's passport</h2><span class="rule" aria-hidden="true"></span></div>
+          <p class="sec-sub">Open a journey and take its stamp, pressed in lacquer red like a seal on dó paper. Thirteen stamps wait along the road — the newest pressed for the walk around Hồ Gươm.</p>
+          <div class="passport">
+            <div class="passport-head">
+              <h3>Digital Passport</h3>
+              <span class="tally" id="stampTally">0 of 13 stamps collected</span>
+            </div>
+            <div class="stamps" id="stamps"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <div class="brocade-strip" aria-hidden="true"></div>
+    <footer class="site" id="contact">
+      <svg class="foot-drum" viewBox="0 0 200 200" aria-hidden="true" data-drum></svg>
+      <div class="foot-in">
+        <div class="foot-brand">
+          <span class="wordmark">H<em>E</em>M'S</span>
+          <p class="script">A journey through Vietnamese culture</p>
+          <p>Journeys, stories and a 3D guide to Vietnam's culture.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#crafts">Discover</a></li>
+            <li><a href="#journeys">Journey</a></li>
+            <li><a href="#passport">Digital Passport</a></li>
+            <li><a href="#cuoi">Cuội</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#contact">Privacy policy</a></li>
+            <li><a href="#contact">Terms of service</a></li>
+            <li><a href="#contact">Data deletion</a></li>
+          </ul>
+        </div>
+        <div class="foot-contact">
+          <h4>Contact</h4>
+          <p>Email — <a href="mailto:hemstech2026@gmail.com">hemstech2026@gmail.com</a></p>
+          <p>Phone — <a href="tel:+84796028032">0796 028 032</a></p>
+          <p><a href="https://www.facebook.com/profile.php?id=61597006125147" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@hems.hm.s" target="_blank" rel="noopener">TikTok</a></p>
+        </div>
+      </div>
+      <div class="foot-base">
+        <div class="foot-base-in">
+          <span>© 2026 HEM'S. All rights reserved.</span>
+          <span>Handmade with love in Hanoi</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= TOUR SHEET ================= -->
+    <div class="sheet-back" id="sheetBack"></div>
+    <article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+      <div class="sheet-progress" aria-hidden="true"><i id="sheetProgress"></i></div>
+      <div class="sheet-top">
+        <nav class="crumbs" aria-label="Breadcrumb">Journeys through the seasons<span class="sep">›</span><b id="crumbTitle"></b></nav>
+        <span class="now-chapter" id="nowChapter"></span>
+        <button class="present-btn" id="presentBtn" type="button" aria-pressed="false" title="Bật chữ lớn để trình diễn cho cả đoàn cùng đọc">Chữ lớn</button>
+        <button class="sheet-close" id="sheetClose" type="button" aria-label="Close this journey">✕</button>
+      </div>
+
+      <div class="j-hero">
+        <div>
+          <p class="tag" id="sheetTag"></p>
+          <h2 id="sheetTitle"></h2>
+          <p class="intro" id="sheetIntro"></p>
+          <div class="j-meta" id="sheetMeta"></div>
+        </div>
+        <figure>
+          <div class="frame"><img id="sheetImg" alt="" /></div>
+          <figcaption id="sheetCaption"></figcaption>
+        </figure>
+      </div>
+
+      <div class="painted-wood" aria-hidden="true" style="margin:26px 36px 0"></div>
+
+      <section class="j-section" aria-labelledby="ovTitle">
+        <div class="j-sec-head"><h3 id="ovTitle">The journey in 4 stops</h3><span class="rule" aria-hidden="true"></span></div>
+        <p class="j-sec-sub" id="ovSub">Four places on one thread — touch a stop and the road takes you straight to its chapter.</p>
+        <div class="road"><div class="ov-grid" id="ovGrid"></div></div>
+      </section>
+
+      <section class="chapters" id="chapters" aria-label="Tour highlights"></section>
+
+      <div id="sheetExtra"></div>
+
+      <div class="finale">
+        <p class="k">Cuối đường · The road's end</p>
+        <h3 id="finaleTitle"></h3>
+        <p>Every road Cuội tells ends the same way — with a seal pressed in lacquer red, so the journey stays with you long after the road does.</p>
+        <div class="row">
+          <button class="stamp-btn" id="stampBtn" type="button">Take this journey's stamp</button>
+          <button class="ghost-btn" id="sheetClose2" type="button">Back to all journeys</button>
+        </div>
+        <span class="hint" id="stampHint">The stamp waits for you in the Digital Passport below.</span>
+      </div>
+    </article>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
